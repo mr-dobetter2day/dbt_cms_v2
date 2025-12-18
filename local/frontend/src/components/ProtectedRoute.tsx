@@ -1,0 +1,1 @@
+if (!isAuthenticated) return <Navigate to="/login" />
